@@ -1,0 +1,3 @@
+# Unlisted demo — do not index. Direct link only.
+User-agent: *
+Disallow: /
