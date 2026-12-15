@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KL Stage — KL Stadium &amp; Arena Concert Directory</title>
+<meta name="description" content="Discover stadium, arena and concert venues across Kuala Lumpur, the Klang Valley and Penang — upcoming concerts, venue capacities, seating plans, transport and official ticket links.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Fraunces:ital,opsz,wght@1,9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="container header-in">
+    <a class="logo" href="#/">
+      <span class="logo-mark">♪</span>
+      <span>KL&nbsp;STAGE<small>Stadium &amp; Arena Directory</small></span>
+    </a>
+
+    <div class="header-search">
+      <span class="hs-icon">⌕</span>
+      <input id="global-search" type="search" placeholder="Search artist, venue, event…" autocomplete="off" aria-label="Search artists, venues and events">
+      <div id="search-results" class="search-results" role="listbox"></div>
+    </div>
+
+    <nav class="main" id="main-nav" aria-label="Primary">
+      <a href="#/" data-route="home">Home</a>
+      <a href="#/venues" data-route="venues">Venues</a>
+      <a href="#/events" data-route="events">Events</a>
+      <a href="#/calendar" data-route="calendar">Calendar</a>
+      <a href="#/compare" data-route="compare">Compare</a>
+      <a href="#/shortlist" data-route="shortlist">Shortlist<span class="shortlist-count" id="shortlist-count" hidden>0</span></a>
+      <a href="#/about" data-route="about">Data &amp; Sources</a>
+    </nav>
+  </div>
+</header>
+
+<main id="app" class="container" style="padding-top:1.6rem;padding-bottom:2rem"></main>
+
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#/" style="margin-bottom:.8rem">
+          <span class="logo-mark">♪</span>
+          <span>KL&nbsp;STAGE<small>Stadium &amp; Arena Directory</small></span>
+        </a>
+        <p class="muted small" style="max-width:38ch;margin:.7rem 0 0">
+          A directory of stadiums, arenas, concert halls and event venues across Kuala Lumpur
+          the Greater Klang Valley and Penang — with upcoming concerts, capacities, seating plans,
+          transport and official ticket links.
+        </p>
+      </div>
+      <div>
+        <h4>Discover</h4>
+        <ul>
+          <li><a href="#/events">Upcoming concerts</a></li>
+          <li><a href="#/calendar">Monthly calendar</a></li>
+          <li><a href="#/venues">Venue directory</a></li>
+          <li><a href="#/compare">Compare venues</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Coverage</h4>
+        <ul>
+          <li>Kuala Lumpur (primary)</li>
+          <li>Petaling Jaya · Shah Alam</li>
+          <li>Subang Jaya · Serdang</li>
+          <li>Genting Highlands · Putrajaya</li>
+          <li>Penang — George Town · Bayan Lepas</li>
+          <li>Butterworth · Batu Kawan · Gelugor</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Data promise</h4>
+        <ul>
+          <li><a href="#/about">How listings are verified</a></li>
+          <li>Official sellers only for ticket links</li>
+          <li>Postponed / completed shows stay in the archive</li>
+          <li>Always confirm on the official seller</li>
+        </ul>
+      </div>
+    </div>
+    <p class="tiny muted" style="border-top:1px solid var(--line);padding-top:1.2rem;margin-top:2rem">
+      KL Stage is an independent directory. Venue/event details are compiled from official venue,
+      promoter and ticketing sources and carry a last-verified date on every record. Dates, prices and
+      capacities can change — confirm with the official seller before buying. Photos are illustrative
+      stock photography, not the venues pictured.
+    </p>
+  </div>
+</footer>
+
+<div id="toast" class="toast" role="status"></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
